@@ -1,4 +1,4 @@
-# Copyflow (v1 Demo)
+# Copyflow 
 
 FastAPI + SQLModel campaign management API backed by SQLite.
 
